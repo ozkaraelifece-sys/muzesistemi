@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.netlify/
+.env
+.env.*
+muzeBilgileri/
+public/uploads/
+*.log
+.DS_Store
+Thumbs.db
